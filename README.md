@@ -3,7 +3,7 @@
 ## Heliactyl
 
 > [!NOTE]  
-> This is Heliactyl Next version 15.0.0-dev.
+> This is Heliactyl Next version 15.0.0-dev. This project is by [foundryoss/heliactyl](https://github.com/foundryoss/heliactyl).
 
 > [!IMPORTANT]  
 > This is a very very early version of Next 15 and is only supported running in development mode at this time. Not much is really implemented, but things work.
